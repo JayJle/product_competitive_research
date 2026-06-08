@@ -44,7 +44,8 @@ Agent Skill 是一组可复用的领域指令、工作流程、工具说明、�
 ```text
 .
 ├── README.md
-├── skill.md
+├── SKILL.md
+├── methodology.md
 ├── templates/
 │   ├── competitive_research_report_template.md
 │   ├── competitor_selection_matrix.md
@@ -61,7 +62,7 @@ Agent Skill 是一组可复用的领域指令、工作流程、工具说明、�
 
 ## 如何使用
 
-1. 阅读 `skill.md`，了解 Agent Skill 的触发条件、输入字段、竞品选择规则和标准工作流程。
+1. 阅读 `SKILL.md`，了解可被 Agent Skill 系统识别的正式入口、触发描述和执行指令；阅读 `methodology.md`，了解更完整的方法论设计说明。
 2. 根据调研场景选择合适模板：
    - 完整报告使用 `templates/competitive_research_report_template.md`
    - 竞品筛选使用 `templates/competitor_selection_matrix.md`
