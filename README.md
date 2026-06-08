@@ -42,7 +42,7 @@ Agent Skill 是一组可复用的领域指令、工作流程、工具说明、�
 ## 项目文件结构
 
 ```text
-competitive-research-agent-skill/
+.
 ├── README.md
 ├── skill.md
 ├── templates/
@@ -112,4 +112,3 @@ python scripts/competitor_matrix_generator.py
 简历描述示例：
 
 > 设计并实现 Competitive Research Agent Skill，将竞品调研方法论标准化为 Agent 可执行流程，包含领域指令、竞品选择规则、报告模板、质量检查脚本、测试用例和迭代记录，用于提升 AI Agent 在产品调研场景中的输出稳定性和可复用性。
-
